@@ -5,13 +5,13 @@
       "Application": "Pcbnew",
       "Version": "10.0.5"
     },
-    "CreationDate": "2026-12-20T19:03:42+01:00"
+    "CreationDate": "2026-12-20T23:40:07+01:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
-      "Name": "wavefreaker-panel-revA",
+      "Name": "wavefreaker-panel-revJ1",
       "GUID": "77617665-6672-4656-916b-65722d70616e",
-      "Revision": "A"
+      "Revision": "J1"
     },
     "Size": {
       "X": 60.82,
@@ -31,37 +31,37 @@
   ],
   "FilesAttributes": [
     {
-      "Path": "wavefreaker-panel-revA-F_Cu.gtl",
+      "Path": "wavefreaker-panel-revJ1-F_Cu.gtl",
       "FileFunction": "Copper,L1,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "wavefreaker-panel-revA-B_Cu.gbl",
+      "Path": "wavefreaker-panel-revJ1-B_Cu.gbl",
       "FileFunction": "Copper,L2,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "wavefreaker-panel-revA-F_Silkscreen.gto",
+      "Path": "wavefreaker-panel-revJ1-F_Silkscreen.gto",
       "FileFunction": "Legend,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "wavefreaker-panel-revA-B_Silkscreen.gbo",
+      "Path": "wavefreaker-panel-revJ1-B_Silkscreen.gbo",
       "FileFunction": "Legend,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "wavefreaker-panel-revA-F_Mask.gts",
+      "Path": "wavefreaker-panel-revJ1-F_Mask.gts",
       "FileFunction": "SolderMask,Top",
       "FilePolarity": "Negative"
     },
     {
-      "Path": "wavefreaker-panel-revA-B_Mask.gbs",
+      "Path": "wavefreaker-panel-revJ1-B_Mask.gbs",
       "FileFunction": "SolderMask,Bot",
       "FilePolarity": "Negative"
     },
     {
-      "Path": "wavefreaker-panel-revA-Edge_Cuts.gm1",
+      "Path": "wavefreaker-panel-revJ1-Edge_Cuts.gm1",
       "FileFunction": "Profile",
       "FilePolarity": "Positive"
     }
@@ -78,7 +78,7 @@
     },
     {
       "Type": "SolderMask",
-      "Color": "Clear",
+      "Color": "Black",
       "Thickness": 0.0152,
       "Name": "Top Solder Mask"
     },
@@ -89,7 +89,7 @@
     },
     {
       "Type": "Dielectric",
-      "Color": "Black",
+      "Color": "Natural",
       "Thickness": 1.524,
       "Material": "FR4",
       "Name": "F.Cu/B.Cu",
@@ -102,7 +102,7 @@
     },
     {
       "Type": "SolderMask",
-      "Color": "Clear",
+      "Color": "Black",
       "Thickness": 0.0152,
       "Name": "Bottom Solder Mask"
     },
