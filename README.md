@@ -1,4 +1,26 @@
 # EurorackWaveFreaker
+
+## MODUL.ARCORE panel / Rev A
+
+This fork adds a black, copper, gold and white **WaveFreaker** panel, with editable
+KiCad sources, fabrication Gerbers and a full-size fit template. The original
+module design and documentation are by [TOILmodular](https://github.com/TOILmodular/EurorackWaveFreaker).
+
+<img height="420" src="PanelDesign/wavefreaker-fitted.svg" alt="WaveFreaker MODUL.ARCORE panel with illustrative hardware">
+
+- **Fabrication instructions:** [PanelFab](PanelFab/README.md)
+- **Fabricator upload:** [Gerber ZIP](PanelFab/release/wavefreaker-panel-revA-gerbers.zip)
+- **Complete editable package:** [Project ZIP](PanelFab/wavefreaker-panel-revA-project.zip)
+- **Print at 100%:** [1:1 fit template](PanelFab/release/output/pdf/wavefreaker-panel-revA-1to1.pdf)
+- **Final exported layers:** [Gerber proof](PanelFab/release/wavefreaker-gerber-proof.png)
+- **Interactive preview:** [Download this self-contained HTML and open it in a browser](PanelDesign/wavefreaker-modularcore.html)
+
+The fabrication release passed KiCad DRC and independent Gerber/Excellon
+readback checks. Physical fit has not been tested; check the 1:1 template
+against the actual hardware and rails before ordering.
+
+## Original module documentation
+
 ## General
 A Wavefolder Eurorack module, based on the design from Music From Outer Space.
 The module contains two folding modes, a step-shape option, and two sub-oscillators (one and two octaves).
