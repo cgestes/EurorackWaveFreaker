@@ -7,14 +7,28 @@ gold and white silkscreen. The MODUL.ARCORE signature follows Blanks de dingue;
 **TOIL / MFOS** remains visible in white on both faces. Original module
 design and documentation: [TOILmodular](https://github.com/TOILmodular/EurorackWaveFreaker).
 
+### JLCPCB: upload this file
+
+**[Download UPLOAD-WAVEFREAKER-RevJ1.zip](https://raw.githubusercontent.com/cgestes/EurorackWaveFreaker/main/JLCPCB_UPLOAD/UPLOAD-WAVEFREAKER-RevJ1.zip)**
+
+Upload this ZIP intact as one design. On an existing order, use **Replace File**.
+It contains only seven Gerber layers and one non-plated drill file; the validated Rev J1 artwork is unchanged.
+**Do not upload an editable `-project.zip`, the repository ZIP or a combined family bundle.** Those contain sources and reference boards.
+See [JLCPCB_UPLOAD](JLCPCB_UPLOAD/README.md) for the upload instructions.
+
 <img height="420" src="PanelDesign/wavefreaker-fitted.png" alt="WAVEFREAKER JLCPCB Gold hatch panel with illustrative hardware">
 
 - **Fabrication and ordering instructions:** [PanelFab](PanelFab/README.md)
-- **Upload this panel to JLCPCB:** [Gerber ZIP](PanelFab/release/wavefreaker-panel-revJ1-gerbers.zip)
-- **Complete editable package:** [Project ZIP](PanelFab/wavefreaker-panel-revJ1-project.zip)
 - **Print at 100%:** [1:1 fit template](PanelFab/release/output/pdf/wavefreaker-panel-revJ1-1to1.pdf)
 - **Front and rear exported layers:** [Gerber proof](PanelFab/release/wavefreaker-gerber-proof.png)
 - **Interactive preview:** [Download this HTML and open it in a browser](PanelDesign/wavefreaker-modularcore.html)
+
+<details>
+<summary>Editable source archive — do not upload to JLCPCB</summary>
+
+[Download the complete source project](PanelFab/wavefreaker-panel-revJ1-project.zip), including editable artwork, reference boards and fabrication snapshots.
+
+</details>
 
 Rev J1 replaces the earlier clear-mask release. All hole centres, diameters and
 the outline are unchanged. KiCad DRC, Gerber/Excellon readback and plotted
